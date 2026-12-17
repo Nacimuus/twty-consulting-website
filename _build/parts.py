@@ -13,7 +13,7 @@ def hero_portrait(alt, roles, caption):
   <div class="orbit orbit--3" aria-hidden="true"></div>
   <div class="orbit orbit--1" aria-hidden="true"><span class="sat"></span></div>
   <div class="orbit orbit--2" aria-hidden="true"><span class="sat"></span></div>
-  <div class="portrait portrait--hero" role="img" aria-label="{alt}">NT</div>
+  <img class="portrait portrait--hero" src="/assets/img/nacim-touenti.webp" alt="{alt}" width="720" height="720" fetchpriority="high">
   <ul class="role-tags">{items}</ul>
   <p class="role-place">{caption}</p>
 </div>"""

@@ -588,3 +588,8 @@ img.portrait { object-fit: cover; width: 100%; height: 100%; }
 .course-card--wide ul { columns: 2; column-gap: 32px; }
 .course-card--wide li { break-inside: avoid; }
 @media (max-width: 760px) { .course-card--wide ul { columns: 1; } }
+
+/* Photo : cadrage centré sur le visage */
+img.portrait { object-fit: cover; object-position: 50% 22%; }
+.about-grid > img.portrait { width: 100%; height: auto; aspect-ratio: 1; }
+.hero-visual img.portrait--hero { position: absolute; inset: 24%; width: 52%; height: 52%; border-radius: 50%; }

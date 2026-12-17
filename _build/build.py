@@ -51,6 +51,7 @@ def graph_base():
         "knowsLanguage": ["fr", "en"],
         "sameAs": SITE["same_as"],
         "email": "mailto:" + SITE["email"],
+        "image": SITE["base_url"] + "/assets/img/nacim-touenti.webp",
     }
     org = {
         "@type": "ProfessionalService",

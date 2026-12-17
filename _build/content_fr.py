@@ -97,7 +97,7 @@ HOME = {
         <a class="btn btn--ghost" href="/{SLUGS['training']}">Voir les formations</a>
       </div>
     </div>
-    {hero_portrait("Portrait de Nacim Touenti (photo à venir)", ["Formateur", "Coach", "Boosteur de startups"], "Paris, Zurich, Tanger")}
+    {hero_portrait("Nacim Touenti", ["Formateur", "Coach", "Boosteur de startups"], "Paris, Zurich, Tanger")}
   </div>
 </section>
 
@@ -643,7 +643,7 @@ ABOUT = {
   <div class="wrap">
     <p class="crumbs"><a href="/">Accueil</a> / À propos</p>
     <div class="about-grid">
-      <div class="portrait" role="img" aria-label="Portrait de Nacim Touenti (photo à venir)">NT</div>
+      <img class="portrait" src="/assets/img/nacim-touenti.webp" alt="Nacim Touenti" width="720" height="720">
       <div>
         <h1>Nacim Touenti</h1>
         <p class="lead">Formateur, coach, boosteur de startups. Et toujours manager de projets internationaux.</p>
@@ -763,9 +763,8 @@ LEGAL = {
   <div class="wrap legal">
     <h1>Mentions légales</h1>
     <h2>Éditeur du site</h2>
-    <p>Twty Consulting — [forme juridique et numéro SIREN à compléter]<br>
+    <p>Twty Consulting — Entreprise individuelle en cours d'immatriculation<br>
     Responsable de la publication : Nacim Touenti<br>
-    Adresse : [adresse du siège à compléter]<br>
     Email : <a href="mailto:{SITE['email']}">{SITE['email']}</a></p>
     <h2>Hébergement</h2>
     <p>GitHub Pages — GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>

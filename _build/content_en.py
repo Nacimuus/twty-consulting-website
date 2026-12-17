@@ -98,7 +98,7 @@ HOME = {
         <a class="btn btn--ghost" href="{u('training')}">See training courses</a>
       </div>
     </div>
-    {hero_portrait("Portrait of Nacim Touenti (photo coming soon)", ["Trainer", "Coach", "Startup booster"], "Paris, Zurich, Tangier")}
+    {hero_portrait("Nacim Touenti", ["Trainer", "Coach", "Startup booster"], "Paris, Zurich, Tangier")}
   </div>
 </section>
 
@@ -538,7 +538,7 @@ ABOUT = {
   <div class="wrap">
     <p class="crumbs"><a href="/en/">Home</a> / About</p>
     <div class="about-grid">
-      <div class="portrait" role="img" aria-label="Portrait of Nacim Touenti (photo coming soon)">NT</div>
+      <img class="portrait" src="/assets/img/nacim-touenti.webp" alt="Nacim Touenti" width="720" height="720">
       <div>
         <h1>Nacim Touenti</h1>
         <p class="lead">Trainer, coach, startup booster. And still an international project manager.</p>
@@ -653,9 +653,8 @@ LEGAL = {
   <div class="wrap legal">
     <h1>Legal notice</h1>
     <h2>Publisher</h2>
-    <p>Twty Consulting — [legal form and company number to be completed]<br>
+    <p>Twty Consulting — Sole proprietorship, registration in progress<br>
     Publication director: Nacim Touenti<br>
-    Address: [registered address to be completed]<br>
     Email: <a href="mailto:{SITE['email']}">{SITE['email']}</a></p>
     <h2>Hosting</h2>
     <p>GitHub Pages — GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA.</p>
